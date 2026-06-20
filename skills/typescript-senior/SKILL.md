@@ -33,7 +33,7 @@ Load this skill when:
 | Situation | Decision |
 |---|---|
 | Need a flexible type | Use `unknown` + narrowing, or a generic, never `any`. |
-| Need optional field | Prefer `T | undefined` over `null` unless domain requires `null`. |
+| Need optional field | Prefer `T \| undefined` over `null` unless domain requires `null`. |
 | Need error propagation | Throw typed errors or return `Result`; do not return `null` on failure silently. |
 | Need shared shape | Use `interface` for public contracts, `type` for unions, mapped types, or aliases. |
 | Need runtime validation | Use Zod, io-ts, or an equivalent schema; do not trust external input types. |
